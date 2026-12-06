@@ -7,7 +7,7 @@ target_sources(cpp_csv_lib
     PUBLIC
     FILE_SET HEADERS
     BASE_DIRS
-        ${CMAKE_SOURCE_DIR}/include
+        ${PROJECT_SOURCE_DIR}/include
     FILES
-        ${CMAKE_SOURCE_DIR}/include/csv/csv_reader.hpp
+        ${PROJECT_SOURCE_DIR}/include/csv/csv_reader.hpp
 )
